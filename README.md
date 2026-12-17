@@ -18,6 +18,20 @@
 
 > Demo project. The store UI is in Hebrew (RTL). Checkout, payment and delivery are simulated: no real payments or sales.
 
+## Screenshots
+
+<img src="docs/screenshots/home.jpg" alt="Home page" />
+
+| Build Your Box: pick the night and the group size | The generated box with live bundle pricing |
+| --- | --- |
+| <img src="docs/screenshots/build-your-box.png" alt="Build Your Box questionnaire" /> | <img src="docs/screenshots/box.png" alt="Generated beer pong box for 12 with a 15% discount" /> |
+
+| Shop with search, categories and sizes | Cart with the box discount |
+| --- | --- |
+| <img src="docs/screenshots/shop.png" alt="Shop page" /> | <img src="docs/screenshots/cart.png" alt="Cart" /> |
+
+<p align="center"><img src="docs/screenshots/mobile.jpg" alt="Mobile home page" width="280" /></p>
+
 ## Features
 
 **Three ways to get a box**
