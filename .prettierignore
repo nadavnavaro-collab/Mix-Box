@@ -1,0 +1,6 @@
+# Generated or not ours to format
+/dist
+/coverage
+/.nx/cache
+/.nx/workspace-data
+package-lock.json

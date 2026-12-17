@@ -1,0 +1,1562 @@
+{
+  "categories": [
+    {
+      "urlName": "soft-drinks",
+      "name": "שתייה קלה ומיקסרים",
+      "boxGroup": "DRINKS",
+      "isAlcoholic": false,
+      "subcategories": [
+        {
+          "urlName": "soft-drinks-classic",
+          "name": "משקאות קלים"
+        },
+        {
+          "urlName": "mixers",
+          "name": "מיקסרים"
+        },
+        {
+          "urlName": "water",
+          "name": "מים"
+        },
+        {
+          "urlName": "alcohol-free",
+          "name": "ללא אלכוהול"
+        }
+      ]
+    },
+    {
+      "urlName": "alcohol",
+      "name": "אלכוהול",
+      "boxGroup": "DRINKS",
+      "isAlcoholic": true,
+      "subcategories": [
+        {
+          "urlName": "beer",
+          "name": "בירה"
+        },
+        {
+          "urlName": "wine",
+          "name": "יין"
+        },
+        {
+          "urlName": "spirits",
+          "name": "משקאות חריפים"
+        }
+      ]
+    },
+    {
+      "urlName": "snacks",
+      "name": "נשנושים",
+      "boxGroup": "SNACKS",
+      "isAlcoholic": false,
+      "subcategories": [
+        {
+          "urlName": "salty-snacks",
+          "name": "מלוחים"
+        },
+        {
+          "urlName": "sweets",
+          "name": "מתוקים"
+        }
+      ]
+    },
+    {
+      "urlName": "party-games",
+      "name": "משחקי מסיבה",
+      "boxGroup": "GAMES",
+      "isAlcoholic": false,
+      "subcategories": [
+        {
+          "urlName": "card-games",
+          "name": "משחקי קלפים"
+        },
+        {
+          "urlName": "group-games",
+          "name": "משחקי קבוצה"
+        }
+      ]
+    },
+    {
+      "urlName": "essentials",
+      "name": "אביזרים ומתכלים",
+      "boxGroup": "ESSENTIALS",
+      "isAlcoholic": false,
+      "subcategories": [
+        {
+          "urlName": "disposables",
+          "name": "חד־פעמי"
+        },
+        {
+          "urlName": "bar-tools",
+          "name": "כלי הגשה ובר"
+        },
+        {
+          "urlName": "ice-garnish",
+          "name": "קרח ותוספות"
+        },
+        {
+          "urlName": "decor",
+          "name": "קישוט"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "urlName": "cola",
+      "name": "קולה",
+      "subcategory": "soft-drinks-classic",
+      "description": "הקלאסיקה של כל ערב: קרה, מוגזת ומתאימה לבד או כמיקסר. בחרו את הגודל שמתאים לקבוצה.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/cola.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/7290000284316",
+          "author": "eliya3, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1500,
+          "price": 890,
+          "inStock": 42,
+          "images": []
+        },
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 2000,
+          "price": 1090,
+          "inStock": 0,
+          "images": [
+            {
+              "path": "/products/cola-two.jpg",
+              "sourceUrl": "https://world.openfoodfacts.org/product/5449000000286",
+              "author": "zeynepozturk11, Open Food Facts contributors",
+              "license": "CC_BY_SA_3",
+              "imageOrder": 0
+            }
+          ]
+        },
+        {
+          "itemsPerPack": 6,
+          "contentPerItem": 330,
+          "price": 2490,
+          "inStock": 2,
+          "images": [
+            {
+              "path": "/products/cola-six.jpg",
+              "sourceUrl": "https://world.openfoodfacts.org/product/7290011018832",
+              "author": "libra, Open Food Facts contributors",
+              "license": "CC_BY_SA_3",
+              "imageOrder": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "urlName": "lemonade",
+      "name": "לימונדה",
+      "subcategory": "soft-drinks-classic",
+      "description": "לימונדה עם נענע, חמצמצה ומרעננת. מעולה עם הרבה קרח, וגם כבסיס לקוקטייל.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/lemonade.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/7290013584816",
+          "author": "yifrah, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1500,
+          "price": 1190,
+          "inStock": 3,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "orange-juice",
+      "name": "מיץ תפוזים",
+      "subcategory": "soft-drinks-classic",
+      "description": "מיץ תפוזים טבעי לשתייה או כמיקסר לוודקה. מגישים קר.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/oj.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/7290016682441",
+          "author": "libra, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1000,
+          "price": 1290,
+          "inStock": 20,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "energy",
+      "name": "משקה אנרגיה",
+      "subcategory": "soft-drinks-classic",
+      "description": "משקה אנרגיה מוגז ברביעיית פחיות. לערבים שנמשכים עד מאוחר.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/energy.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/9002490241148",
+          "author": "openfoodfacts-contributors, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 4,
+          "contentPerItem": 250,
+          "price": 2490,
+          "inStock": 15,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "tonic-water",
+      "name": "טוניק",
+      "subcategory": "mixers",
+      "description": "מי טוניק מוגזים עם מרירות עדינה. השותף הקבוע של הג׳ין, וטעים גם לבד עם לימון.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/tonic.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/7290019056324",
+          "author": "foodless, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1500,
+          "price": 990,
+          "inStock": 25,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "soda",
+      "name": "סודה",
+      "subcategory": "mixers",
+      "description": "סודה מוגזת ונקייה. מוסיפים לוויסקי, ליין או לסירופ פירות.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/soda.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/7290019056119",
+          "author": "foodless, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1500,
+          "price": 690,
+          "inStock": 50,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "ginger-ale",
+      "name": "ג׳ינג׳ר אייל",
+      "subcategory": "mixers",
+      "description": "ג׳ינג׳ר אייל מוגז עם טעם ג׳ינג׳ר עדין. מיקסר קלאסי לוויסקי ולרום, וטעים גם לבד.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/gingerale.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/3560071436780",
+          "author": "org-carrefour, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1000,
+          "price": 1090,
+          "inStock": 18,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "cocktail-syrup",
+      "name": "סירופ לקוקטיילים",
+      "subcategory": "mixers",
+      "description": "סירופ מוחיטו לקוקטיילים ולמוקטיילים. כמה טיפות עם סודה, ליים ונענע מספיקות לכוס מושלמת.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/syrup.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/3052910015961",
+          "author": "foodless, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1,
+          "price": 1990,
+          "inStock": 11,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "mineral-water",
+      "name": "מים מינרליים",
+      "subcategory": "water",
+      "description": "מים מינרליים לכל השולחן. כדאי שיהיו בהישג יד לאורך כל הערב.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/water.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/7290019056973",
+          "author": "smoothie-app, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 6,
+          "contentPerItem": 1500,
+          "price": 1490,
+          "inStock": 30,
+          "images": []
+        },
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 500,
+          "price": 350,
+          "inStock": 50,
+          "images": [
+            {
+              "path": "/products/water-small.jpg",
+              "sourceUrl": "https://world.openfoodfacts.org/product/7290000688077",
+              "author": "lanskaya, Open Food Facts contributors",
+              "license": "CC_BY_SA_3",
+              "imageOrder": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "urlName": "alcohol-free-beer",
+      "name": "בירה ללא אלכוהול",
+      "subcategory": "alcohol-free",
+      "description": "בירה ללא אלכוהול עם טעם של בירה אמיתית. לנהגים, למי שלא שותה, ולכל מי שרוצה משהו קר ביד.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/beerAlt.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/8712000050702",
+          "author": "pommeorange147, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 6,
+          "contentPerItem": 330,
+          "price": 3990,
+          "inStock": 20,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "mocktail-mix",
+      "name": "מיקס מוקטיילים",
+      "subcategory": "alcohol-free",
+      "description": "מוקטייל מוכן בטעם מוחיטו, בלי אלכוהול. מוזגים על קרח ומוסיפים פלח ליים.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/mixAlt.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/3124480184764",
+          "author": "kiliweb, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1000,
+          "price": 2490,
+          "inStock": 15,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "sparkling-grape-juice",
+      "name": "מיץ ענבים מבעבע",
+      "subcategory": "alcohol-free",
+      "description": "מיץ ענבים מבעבע, חגיגי כמו יין ובלי אלכוהול. מתאים להרמת כוסית לכל הגילים.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/grapeAlt.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/5010388800166",
+          "author": "kiliweb, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1,
+          "price": 2990,
+          "inStock": 12,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "lager-beer",
+      "name": "בירה לאגר",
+      "subcategory": "beer",
+      "description": "בירת לאגר בהירה וקלה, הכי טובה כשהיא ממש קרה. מתאימה לכל ערב עם חברים.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/beer.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/3119780268054",
+          "author": "kiliweb, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 6,
+          "contentPerItem": 330,
+          "price": 5490,
+          "inStock": 18,
+          "images": []
+        },
+        {
+          "itemsPerPack": 24,
+          "contentPerItem": 330,
+          "price": 18900,
+          "inStock": 4,
+          "images": [
+            {
+              "path": "/products/beer-case.jpg",
+              "sourceUrl": "https://world.openfoodfacts.org/product/3080216024431",
+              "author": "org-brasseries-kronenbourg, Open Food Facts contributors",
+              "license": "CC_BY_SA_3",
+              "imageOrder": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "urlName": "wheat-beer",
+      "name": "בירת חיטה",
+      "subcategory": "beer",
+      "description": "בירת חיטה עכורה ורכה עם ניחוחות הדרים. שישייה של בקבוקים לחלוקה.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/wheatbeer.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/3665549051936",
+          "author": "org-idiffusion, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 6,
+          "contentPerItem": 330,
+          "price": 5990,
+          "inStock": 9,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "ipa-beer",
+      "name": "בירת IPA",
+      "subcategory": "beer",
+      "description": "בירת IPA עם כשות ארומטית ומרירות מאוזנת. לאוהבי בירה עם טעם מובהק.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/ipa.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/3665549051950",
+          "author": "org-idiffusion, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 6,
+          "contentPerItem": 330,
+          "price": 6490,
+          "inStock": 4,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "red-wine",
+      "name": "יין אדום",
+      "subcategory": "wine",
+      "description": "יין אדום יבש עם גוף בינוני ופירות כהים. מתאים לארוחת ערב או לערב זוגי.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/wine.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carignan_wine.jpg",
+          "author": "Drinking (Wikimedia Commons user)",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 750,
+          "price": 6990,
+          "inStock": 14,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "white-wine",
+      "name": "יין לבן",
+      "subcategory": "wine",
+      "description": "יין לבן יבש ורענן עם ניחוחות פרי. מגישים קר, ליד דגים, סלטים וגבינות.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/whitewine.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/7290015781084",
+          "author": "kiliweb, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 750,
+          "price": 5990,
+          "inStock": 10,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "rose-wine",
+      "name": "יין רוזה",
+      "subcategory": "wine",
+      "description": "יין רוזה קליל וחצי יבש עם ניחוח פירות אדומים. מגישים קר בערבי קיץ.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/rose.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/5601012011500",
+          "author": "foodrepo, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 750,
+          "price": 5990,
+          "inStock": 6,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "sparkling-wine",
+      "name": "יין מבעבע",
+      "subcategory": "wine",
+      "description": "יין מבעבע חגיגי עם בועות עדינות. להרמת כוסית בתחילת הערב.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/sparkling.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/8410036810177",
+          "author": "prepperapp, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 750,
+          "price": 5490,
+          "inStock": 0,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "vodka",
+      "name": "וודקה",
+      "subcategory": "spirits",
+      "description": "וודקה נקייה ונייטרלית, הבסיס לרוב הקוקטיילים. מתאימה עם טוניק, מיץ או סודה.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/vodka.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/7312040017683",
+          "author": "openfoodfacts-contributors, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 700,
+          "price": 8990,
+          "inStock": 2,
+          "images": []
+        },
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1000,
+          "price": 11990,
+          "inStock": 6,
+          "images": [
+            {
+              "path": "/products/vodka-liter.jpg",
+              "sourceUrl": "https://world.openfoodfacts.org/product/7312040017034",
+              "author": "thaialagata, Open Food Facts contributors",
+              "license": "CC_BY_SA_3",
+              "imageOrder": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "urlName": "scotch-whisky",
+      "name": "וויסקי סקוטי",
+      "subcategory": "spirits",
+      "description": "וויסקי סקוטי בלנדד עם טעם מעושן עדין. מגישים נקי, עם קרח או עם סודה.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/whiskey.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/5000267186078",
+          "author": "prepperapp, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 700,
+          "price": 12990,
+          "inStock": 8,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "arak",
+      "name": "ערק",
+      "subcategory": "spirits",
+      "description": "ערק אניס צלול שהופך חלבי עם מים וקרח. מתאים לשולחן מזה ולארוחה ארוכה.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/arak.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arak_Askalon_Israel.JPG",
+          "author": "Falcodigiada",
+          "license": "CC_BY_SA_4",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 700,
+          "price": 6990,
+          "inStock": 12,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "gin",
+      "name": "ג׳ין",
+      "subcategory": "spirits",
+      "description": "ג׳ין לונדון יבש עם ארומה של ערער והדרים. מושלם עם טוניק, קרח ופלח ליים.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/gin.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/5000289925440",
+          "author": "twoflower, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 700,
+          "price": 10990,
+          "inStock": 5,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "rum",
+      "name": "רום",
+      "subcategory": "spirits",
+      "description": "רום לבן קליל, הבסיס למוחיטו ולקוקטיילים טרופיים.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/rum.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/1040627073147",
+          "author": "jiesse, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 700,
+          "price": 8990,
+          "inStock": 7,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "tequila",
+      "name": "טקילה",
+      "subcategory": "spirits",
+      "description": "טקילה רפוסדו עם רכות של חבית. מגישים כשוט עם ליים ומלח, או בקוקטייל מרגריטה.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/tequila.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/7501035042131",
+          "author": "rochus, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 700,
+          "price": 11990,
+          "inStock": 2,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "fruit-liqueur",
+      "name": "ליקר פירות",
+      "subcategory": "spirits",
+      "description": "ליקר פירות מתוק וארומטי בטעם לימון. מגישים קר מאוד בכוסות קטנות, אחרי האוכל.",
+      "contentUnit": "ML",
+      "images": [
+        {
+          "path": "/products/liqueur.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/3596710403158",
+          "author": "org-auchan-apaw, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 500,
+          "price": 6490,
+          "inStock": 9,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "salted-chips",
+      "name": "צ׳יפס מלוח",
+      "subcategory": "salty-snacks",
+      "description": "צ׳יפס תפוחי אדמה במלח, פריך וקלאסי. הנשנוש שתמיד נגמר ראשון.",
+      "contentUnit": "G",
+      "images": [
+        {
+          "path": "/products/chips.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/7290000178721",
+          "author": "kiliweb, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 200,
+          "price": 1290,
+          "inStock": 60,
+          "images": []
+        },
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 50,
+          "price": 490,
+          "inStock": 0,
+          "images": [
+            {
+              "path": "/products/chips-small.jpg",
+              "sourceUrl": "https://world.openfoodfacts.org/product/7290008745239",
+              "author": "yifrah, Open Food Facts contributors",
+              "license": "CC_BY_SA_3",
+              "imageOrder": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "urlName": "butter-popcorn",
+      "name": "פופקורן חמאה",
+      "subcategory": "salty-snacks",
+      "description": "פופקורן בטעם חמאה, קל ואוורירי. מושלם לערב סרט או משחק.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/popcorn.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/3577060130048",
+          "author": "tudor87, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1,
+          "price": 990,
+          "inStock": 0,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "pretzels",
+      "name": "בייגלה שטוח",
+      "subcategory": "salty-snacks",
+      "description": "בייגלה שטוח ופריך עם מלח גס. נשנוש מלוח שמתאים במיוחד לבירה.",
+      "contentUnit": "G",
+      "images": [
+        {
+          "path": "/products/pretzels.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/8681042336009",
+          "author": "smoothie-app, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 250,
+          "price": 1190,
+          "inStock": 30,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "mixed-nuts",
+      "name": "מיקס אגוזים",
+      "subcategory": "salty-snacks",
+      "description": "מיקס אגוזים קלויים ומלוחים. חטיף מזין שמחזיק את כל הערב.",
+      "contentUnit": "G",
+      "images": [
+        {
+          "path": "/products/nuts.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/01892062",
+          "author": "macrofactor, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 300,
+          "price": 2490,
+          "inStock": 18,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "bamba",
+      "name": "במבה",
+      "subcategory": "salty-snacks",
+      "description": "במבה, חטיף הבוטנים האהוב. רביעייה של שקיות לחלוקה קלה בין כולם.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/bamba.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/7290000066318",
+          "author": "kiliweb, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 4,
+          "contentPerItem": 1,
+          "price": 1390,
+          "inStock": 40,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "dark-chocolate",
+      "name": "שוקולד מריר",
+      "subcategory": "sweets",
+      "description": "שוקולד מריר עם טעם קקאו עמוק. מתאים לנשנוש מתוק אחרי האוכל או ליד כוס יין.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/choc.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/1226280854266",
+          "author": "openfoodfacts-contributors, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1,
+          "price": 1490,
+          "inStock": 22,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "gummy-candy",
+      "name": "סוכריות גומי",
+      "subcategory": "sweets",
+      "description": "סוכריות גומי פירותיות ורכות בשקית גדולה. מתאימות למי שאוהב את הערב מתוק.",
+      "contentUnit": "G",
+      "images": [
+        {
+          "path": "/products/gummies.jpg",
+          "sourceUrl": "https://world.openfoodfacts.org/product/9002859087189",
+          "author": "kiliweb, Open Food Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 400,
+          "price": 1690,
+          "inStock": 25,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "icebreaker-cards",
+      "name": "קלפי שוברי קרח",
+      "subcategory": "card-games",
+      "description": "קלפי שאלות שעוזרים לכולם להכיר ולהיפתח. מתאים לקבוצה חדשה או לחברים ותיקים שרוצים לשמוע סיפורים חדשים.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/icebreak.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devil_N_Angel_Party_Card_Game_Box.jpg",
+          "author": "DNAcardgames",
+          "license": "CC_BY_SA_4",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1,
+          "price": 5900,
+          "inStock": 9,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "couples-conversation-game",
+      "name": "משחק שיחה לזוגות",
+      "subcategory": "card-games",
+      "description": "משחק שיחה לזוגות עם שאלות שמובילות לשיחות עמוקות ומצחיקות. מתאים לערב זוגי בבית.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/couples.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elite_conversation_cards_game.jpg",
+          "author": "Unknown author (McLoughlin Bros., 1887)",
+          "license": "PUBLIC_DOMAIN",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1,
+          "price": 8900,
+          "inStock": 11,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "party-card-game",
+      "name": "משחק קלפים למסיבה (שתייה)",
+      "subcategory": "card-games",
+      "description": "משחק קלפים מהיר למסיבה, עם משימות ואתגרים לכל הקבוצה. משחקים עם שתייה רגילה, ומתאים לכל הגילים.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/drinkgame.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cards_Against_Humanity_1_2019-01-27.jpg",
+          "author": "FASTILY",
+          "license": "CC_BY_SA_4",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1,
+          "price": 7900,
+          "inStock": 8,
+          "images": []
+        }
+      ],
+      "isAdultThemed": true
+    },
+    {
+      "urlName": "trivia-game",
+      "name": "משחק טריוויה",
+      "subcategory": "group-games",
+      "description": "משחק טריוויה קבוצתי עם שאלות מכל התחומים. מתחלקים לקבוצות ומגלים מי באמת יודע הכי הרבה.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/trivia.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trivial_Pursuit_Party.jpg",
+          "author": "JIP",
+          "license": "CC_BY_SA_4",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1,
+          "price": 12900,
+          "inStock": 6,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "beer-pong-kit",
+      "name": "ערכת ביר פונג",
+      "subcategory": "group-games",
+      "description": "ערכת ביר פונג עם כוסות וכדורים. מסדרים משולש בכל צד של השולחן ומתחילים לזרוק. אפשר לשחק גם עם שתייה קלה.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/bpkit.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beer_pong_table.jpg",
+          "author": "Epauwels",
+          "license": "CC_BY_SA_4",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1,
+          "price": 6900,
+          "inStock": 3,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "disposable-cups",
+      "name": "כוסות חד־פעמיות",
+      "subcategory": "disposables",
+      "description": "כוסות חד־פעמיות שקופות לשתייה קלה ולבירה. חוסכות שטיפה בסוף הערב.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/cups.jpg",
+          "sourceUrl": "https://world.openproductsfacts.org/product/3250392060893",
+          "author": "kiliweb, Open Products Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 20,
+          "contentPerItem": 1,
+          "price": 1490,
+          "inStock": 35,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "napkins",
+      "name": "מפיות",
+      "subcategory": "disposables",
+      "description": "מפיות נייר לבנות לשולחן. תמיד צריך יותר ממה שחושבים.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/napkins.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Napkins_-_isolated.png",
+          "author": "Alanthebox",
+          "license": "CC0",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 50,
+          "contentPerItem": 1,
+          "price": 790,
+          "inStock": 50,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "cocktail-straws",
+      "name": "קשיות קוקטייל",
+      "subcategory": "disposables",
+      "description": "קשיות קוקטייל צבעוניות לכוסות ולמוקטיילים. מוסיפות צבע לשולחן.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/straws.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colorful_plastic_straws_(4273847676).jpg",
+          "author": "Horia Varlan from Bucharest, Romania",
+          "license": "CC_BY_2",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 50,
+          "contentPerItem": 1,
+          "price": 990,
+          "inStock": 0,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "stirrers",
+      "name": "מקלות ערבוב",
+      "subcategory": "disposables",
+      "description": "מקלות ערבוב לכוסות ולקוקטיילים, באריזה גדולה.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/stirrers.jpg",
+          "sourceUrl": "https://world.openproductsfacts.org/product/3256227445576",
+          "author": "kiliweb, Open Products Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 50,
+          "contentPerItem": 1,
+          "price": 990,
+          "inStock": 40,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "wine-glasses",
+      "name": "כוסות יין",
+      "subcategory": "bar-tools",
+      "description": "זוג כוסות יין מזכוכית עם רגל. לערב זוגי או לארוחה מיוחדת.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/wineglass.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pair_of_wine_glasses.jpg",
+          "author": "Patrick Kennedy",
+          "license": "CC_BY_2",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 2,
+          "contentPerItem": 1,
+          "price": 3990,
+          "inStock": 7,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "shot-glasses",
+      "name": "כוסות צ׳ייסר",
+      "subcategory": "bar-tools",
+      "description": "כוסות צ׳ייסר קטנות מזכוכית. לשוטים, לטעימות ולליקר אחרי האוכל.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/shots.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Four_shot_glasses.jpg",
+          "author": "Santeri Viinamäki",
+          "license": "CC_BY_SA_4",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 12,
+          "contentPerItem": 1,
+          "price": 1990,
+          "inStock": 25,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "reusable-cups",
+      "name": "כוסות רב־פעמיות",
+      "subcategory": "bar-tools",
+      "description": "כוסות רב־פעמיות מפלסטיק קשיח. חוסכות בפסולת ומחזיקות ערב שלם.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/reusablecups.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ecocup.jpg",
+          "author": "Lisa KLpw",
+          "license": "CC_BY_SA_4",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 6,
+          "contentPerItem": 1,
+          "price": 3490,
+          "inStock": 14,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "bottle-opener",
+      "name": "פותחן בקבוקים",
+      "subcategory": "bar-tools",
+      "description": "פותחן בקבוקים ממתכת. האביזר שתמיד נעלם כשהכי צריך אותו.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/opener.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bottle_Opener.jpg",
+          "author": "Ich",
+          "license": "PUBLIC_DOMAIN",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1,
+          "price": 1490,
+          "inStock": 30,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "corkscrew",
+      "name": "חולץ פקקים",
+      "subcategory": "bar-tools",
+      "description": "חולץ פקקים בסגנון מלצרים, מנירוסטה. פותח בקבוק יין בקלות.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/corkscrew.jpg",
+          "sourceUrl": "https://world.openproductsfacts.org/product/3601029944275",
+          "author": "jusdekiwi, Open Products Facts contributors",
+          "license": "CC_BY_SA_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1,
+          "price": 2490,
+          "inStock": 12,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "cocktail-shaker",
+      "name": "שייקר לקוקטיילים",
+      "subcategory": "bar-tools",
+      "description": "שייקר לקוקטיילים עם מסננת מובנית. מנערים עם קרח ומוזגים ישר לכוס.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/shaker.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cocktail_shaker-01.jpg",
+          "author": "Dinner Series",
+          "license": "CC_BY_2",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1,
+          "price": 4990,
+          "inStock": 6,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "jigger",
+      "name": "ג׳יגר מדידה",
+      "subcategory": "bar-tools",
+      "description": "ג׳יגר מדידה כפול למינון מדויק של אלכוהול וסירופים בקוקטייל.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/jigger.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Using_a_jigger.jpg",
+          "author": "Stefan Giesbert (www.cocktailpodcast.de)",
+          "license": "CC_BY_SA_4",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1,
+          "price": 1990,
+          "inStock": 9,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "coasters",
+      "name": "תחתיות לכוסות",
+      "subcategory": "bar-tools",
+      "description": "תחתיות לכוסות ששומרות על השולחן יבש ונקי.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/coasters.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cork_coaster.jpg",
+          "author": "André Karwath aka Aka",
+          "license": "CC_BY_SA_2_5",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 8,
+          "contentPerItem": 1,
+          "price": 1990,
+          "inStock": 15,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "ice-bag",
+      "name": "שקית קרח",
+      "subcategory": "ice-garnish",
+      "description": "שקית קוביות קרח, כדי שהשתייה תישאר קרה כל הערב. כדאי לשמור במקפיא עד ההגעה.",
+      "contentUnit": "G",
+      "images": [
+        {
+          "path": "/products/ice.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_CWB_%E9%8A%85%E9%91%BC%E7%81%A3_Causeway_Bay_%E9%A7%B1%E5%85%8B%E9%81%93_Lockhart_Road_7-11_store_goods_Ice_Cubes_June_2019_SSG_02.jpg",
+          "author": "Shekart KOOsci",
+          "license": "CC_BY_SA_4",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 2000,
+          "price": 800,
+          "inStock": 40,
+          "images": []
+        },
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 5000,
+          "price": 1690,
+          "inStock": 20,
+          "images": [
+            {
+              "path": "/products/ice-big.jpg",
+              "sourceUrl": "https://world.openfoodfacts.org/product/8426342000010",
+              "author": "kiliweb, Open Food Facts contributors",
+              "license": "CC_BY_SA_3",
+              "imageOrder": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "urlName": "limes",
+      "name": "ליים",
+      "subcategory": "ice-garnish",
+      "description": "ליים טרי לקוקטיילים, לבירה ולמשקאות קלים. סוחטים או חותכים לפלחים.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/limes.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-070730-7918-Citrus_latifolia-in_store-Foodland_Pukalani-Maui_(24797203471).jpg",
+          "author": "Forest and Kim Starr",
+          "license": "CC_BY_3",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 6,
+          "contentPerItem": 1,
+          "price": 990,
+          "inStock": 3,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "fresh-mint",
+      "name": "נענע טרייה",
+      "subcategory": "ice-garnish",
+      "description": "נענע טרייה למוחיטו, ללימונדה ולתה. מוסיפה ריח וטעם של רעננות.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/mint.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Fresh_Mint_from_San_Francisco_Farmers_Market.jpg",
+          "author": "HaJunkiyada",
+          "license": "CC_BY_SA_4",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 1,
+          "contentPerItem": 1,
+          "price": 690,
+          "inStock": 0,
+          "images": []
+        }
+      ]
+    },
+    {
+      "urlName": "balloons",
+      "name": "בלונים צבעוניים",
+      "subcategory": "decor",
+      "description": "בלונים צבעוניים לקישוט החדר. מנפחים, קושרים ומקבלים אווירה של מסיבה.",
+      "contentUnit": "PIECE",
+      "images": [
+        {
+          "path": "/products/balloons.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_bunch_of_balloons.jpg",
+          "author": "Valerie Everett",
+          "license": "CC_BY_SA_2",
+          "imageOrder": 0
+        }
+      ],
+      "variants": [
+        {
+          "itemsPerPack": 20,
+          "contentPerItem": 1,
+          "price": 1490,
+          "inStock": 25,
+          "images": []
+        }
+      ]
+    }
+  ]
+}

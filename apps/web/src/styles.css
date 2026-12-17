@@ -1,0 +1,155 @@
+@import 'tailwindcss';
+
+/*
+ * MIXBOX design tokens (approved design, Fresh & Vibrant). Components use
+ * these role names, never raw palette classes (`bg-gray-200`) or arbitrary
+ * values (`text-[15px]`). A new font size, radius or shadow token must also
+ * be registered in lib/cn.ts.
+ */
+@theme {
+  --font-sans: 'Rubik', system-ui, sans-serif;
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+
+  --color-ink: #17123b;
+  --color-ink-body: #374151;
+  --color-ink-soft: #4b5563;
+  --color-brand: #7c3aed;
+  --color-brand-dark: #5b21b6;
+  --color-brand-deep: #2e1065;
+  --color-brand-pink: #c026d3;
+  --color-line: #ede9fe;
+  --color-line-strong: #ddd6fe;
+  --color-surface: #faf9ff;
+  /* The segmented control's track (login / register tabs) */
+  --color-brand-soft: #f5f3ff;
+  /* The yellow underline under "Mix Your Night." */
+  --color-highlight: #fde047;
+  /* Text on the pink promo card */
+  --color-promo-ink: #831843;
+
+  /* State colours: every success, error and disabled thing looks the same */
+  --color-success: #166534;
+  --color-success-soft: #dcfce7;
+  --color-danger: #b91c1c;
+  --color-danger-soft: #fee2e2;
+  /* An invalid field's border, and the text of an error box on danger-soft */
+  --color-danger-line: #dc2626;
+  --color-danger-ink: #991b1b;
+  /* Behind an invalid field and a danger Alert: lighter than danger-soft */
+  --color-danger-wash: #fef2f2;
+  /* Something to fix or wait for, nothing failed (a cart line, a busy search).
+     The line is amber-600, not #F59E0B: it keeps 3:1 on warning-soft and white */
+  --color-warning-line: #d97706;
+  --color-warning-soft: #fffbeb;
+  --color-warning-ink: #92400e;
+  --color-disabled: #e5e7eb;
+  --color-disabled-line: #d1d5db;
+  --color-disabled-ink: #4b5563;
+
+  /* Card tiles per box group */
+  --color-tile-drinks: #ede9fe;
+  --color-tile-snacks: #fef9c3;
+  --color-tile-games: #fbcfe8;
+  --color-tile-essentials: #e0f2fe;
+
+  /* Box group marks (the carousel's dots and item chips) */
+  --color-group-drinks: #7c3aed;
+  --color-group-snacks: #f59e0b;
+  --color-group-games: #db2777;
+  --color-group-essentials: #0ea5e9;
+
+  /* Type scale, by role */
+  --text-micro: 11px;
+  --text-caption: 13px;
+  --text-body: 15px;
+  /* An Alert's message and a field's error: a step under the body */
+  --text-message: 14px;
+  /* Form controls and their surrounding text: 16px also stops iOS zooming in */
+  --text-control: 16px;
+  --text-lead: 17px;
+  --text-price: 20px;
+  --text-heading: 24px;
+  --text-section: 28px;
+  --text-headline: 36px;
+  --text-display: 44px;
+  /* The Home hero headline */
+  --text-hero: 64px;
+
+  --radius-card: 20px;
+  --radius-hero: 28px;
+  /* A standalone form panel (login), its segmented control and the segments */
+  --radius-panel: 24px;
+  --radius-segment: 14px;
+  --radius-tab: 10px;
+  /* An Alert (error, warning, info) */
+  --radius-alert: 16px;
+
+  --shadow-header: 0 2px 12px rgb(46 16 101 / 0.06);
+  --shadow-card: 0 14px 28px rgb(46 16 101 / 0.1);
+  --shadow-panel: 0 4px 16px rgb(46 16 101 / 0.06);
+  --shadow-tab: 0 1px 4px rgb(46 16 101 / 0.12);
+  /* A danger Alert lifts off the page */
+  --shadow-alert: 0 8px 20px rgb(185 28 28 / 0.12);
+
+  /* A placeholder card's light sweeping across (with the `shimmer` utility) */
+  --animate-shimmer: shimmer 1.4s linear infinite;
+  @keyframes shimmer {
+    from {
+      background-position: 200% 0;
+    }
+    to {
+      background-position: -200% 0;
+    }
+  }
+
+  /* A danger Alert's one small shake as it appears (motion-safe only) */
+  --animate-nudge: nudge 0.45s ease 1;
+  @keyframes nudge {
+    0%,
+    100% {
+      transform: none;
+    }
+    20% {
+      transform: translateX(-6px);
+    }
+    40% {
+      transform: translateX(5px);
+    }
+    60% {
+      transform: translateX(-3px);
+    }
+    80% {
+      transform: translateX(2px);
+    }
+  }
+}
+
+/* A loading placeholder's surface; `animate-shimmer` sweeps the light over it */
+@utility shimmer {
+  background-image: linear-gradient(
+    90deg,
+    var(--color-brand-soft) 25%,
+    var(--color-line) 50%,
+    var(--color-brand-soft) 75%
+  );
+  background-size: 200% 100%;
+}
+
+@layer base {
+  body {
+    @apply bg-white font-sans text-ink;
+  }
+
+  :focus-visible {
+    @apply outline-3 outline-offset-2 outline-brand;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

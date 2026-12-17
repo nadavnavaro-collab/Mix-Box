@@ -1,0 +1,108 @@
+{
+  "name": "api",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/api/src",
+  "projectType": "application",
+  "tags": ["scope:api", "type:app"],
+  "targets": {
+    "prune-lockfile": {
+      "dependsOn": ["build"],
+      "cache": true,
+      "executor": "@nx/js:prune-lockfile",
+      "outputs": [
+        "{workspaceRoot}/dist/apps/api/package.json",
+        "{workspaceRoot}/dist/apps/api/package-lock.json"
+      ],
+      "options": {
+        "buildTarget": "build"
+      }
+    },
+    "copy-workspace-modules": {
+      "dependsOn": ["build"],
+      "cache": true,
+      "outputs": ["{workspaceRoot}/dist/apps/api/workspace_modules"],
+      "executor": "@nx/js:copy-workspace-modules",
+      "options": {
+        "buildTarget": "build"
+      }
+    },
+    "prune": {
+      "dependsOn": ["prune-lockfile", "copy-workspace-modules"],
+      "executor": "nx:noop"
+    },
+    "serve": {
+      "continuous": true,
+      "executor": "@nx/js:node",
+      "defaultConfiguration": "development",
+      "dependsOn": ["build"],
+      "readyWhen": {
+        "signal": true
+      },
+      "options": {
+        "buildTarget": "api:build",
+        "runBuildTargetDependencies": false
+      },
+      "configurations": {
+        "development": {
+          "buildTarget": "api:build:development"
+        },
+        "production": {
+          "buildTarget": "api:build:production"
+        }
+      }
+    },
+    "test": {
+      "options": {
+        "passWithNoTests": true
+      }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc --noEmit -p apps/api/tsconfig.app.json && tsc --noEmit -p apps/api/tsconfig.spec.json"
+      }
+    },
+    "migration-run": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "SWC_NODE_PROJECT=apps/api/tsconfig.app.json node -r @swc-node/register node_modules/typeorm/cli.js migration:run -d apps/api/src/database/data-source.ts"
+      }
+    },
+    "migration-revert": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "SWC_NODE_PROJECT=apps/api/tsconfig.app.json node -r @swc-node/register node_modules/typeorm/cli.js migration:revert -d apps/api/src/database/data-source.ts"
+      }
+    },
+    "migration-generate": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "SWC_NODE_PROJECT=apps/api/tsconfig.app.json node -r @swc-node/register node_modules/typeorm/cli.js migration:generate apps/api/src/database/migrations/{args.name} -d apps/api/src/database/data-source.ts"
+      }
+    },
+    "migration-create": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "SWC_NODE_PROJECT=apps/api/tsconfig.app.json node -r @swc-node/register node_modules/typeorm/cli.js migration:create apps/api/src/database/migrations/{args.name}"
+      }
+    },
+    "seed": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "SWC_NODE_PROJECT=apps/api/tsconfig.app.json node -r @swc-node/register apps/api/src/database/seed.ts"
+      }
+    },
+    "box-search-samples": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "SWC_NODE_PROJECT=apps/api/tsconfig.app.json node -r @swc-node/register apps/api/src/box-search/samples/run-samples.ts {args.only}"
+      }
+    },
+    "test-int": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "jest -c apps/api/jest.int.config.cts --runInBand"
+      }
+    }
+  }
+}

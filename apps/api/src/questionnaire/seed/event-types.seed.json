@@ -1,0 +1,88 @@
+{
+  "eventTypes": [
+    {
+      "urlName": "friends-night",
+      "title": "ערב חברים",
+      "reason": "משחק שוברי קרח שפותח את הערב, שתייה לכל הקבוצה, נשנושים, קרח וכוסות.",
+      "box": "friends-night",
+      "alternative": null
+    },
+    {
+      "urlName": "pre-game",
+      "title": "פרה־גיים / מסיבת בית",
+      "reason": "משחק מסיבה, בקבוק ומיקסרים, קשיות קוקטייל, קרח וכוסות.",
+      "box": "pre-game",
+      "alternative": null
+    },
+    {
+      "urlName": "beer-pong",
+      "title": "ערב ביר פונג",
+      "reason": "ערכת ביר פונג עם כוסות וכדורים (אז לא הוספנו כוסות נוספות), בירה, נשנושים וקרח.",
+      "box": "beer-pong",
+      "alternative": null
+    },
+    {
+      "urlName": "game-night",
+      "title": "ערב משחקים",
+      "reason": "משחק טריוויה, פופקורן וצ׳יפס, שתייה קלה ומים, כוסות ומפיות.",
+      "box": "game-night",
+      "alternative": null
+    },
+    {
+      "urlName": "date-night",
+      "title": "ערב זוגי",
+      "reason": "משחק שיחה לזוגות, בקבוק יין, שוקולד מריר וכוסות יין לשניים.",
+      "box": "date-night",
+      "alternative": "couples-games"
+    },
+    {
+      "urlName": "chill",
+      "title": "ערב צ׳יל",
+      "reason": "משחק קלפים קליל, לימונדה, נשנושים וכל האביזרים הבסיסיים.",
+      "box": "chill",
+      "alternative": null
+    },
+    {
+      "urlName": "cocktail-night",
+      "title": "ערב קוקטיילים",
+      "reason": "ג׳ין ורום עם טוניק, סודה וסירופ, ליים ונענע, שייקר וג׳יגר כדי לערבב כמו בבר, אגוזים וקרח.",
+      "box": "cocktail-night",
+      "alternative": null
+    },
+    {
+      "urlName": "birthday",
+      "title": "יום הולדת",
+      "reason": "בלונים, בקבוק מבעבע להרמת כוסית, לימונדה, ממתקים ופופקורן, ומשחק טריוויה כדי שכולם יכירו את בעל השמחה.",
+      "box": "birthday",
+      "alternative": null
+    },
+    {
+      "urlName": "movie-night",
+      "title": "ערב סרט",
+      "reason": "פופקורן, קולה וסוכריות גומי, צ׳יפס לפני הסרט וטריוויה לאחריו. בלי אלכוהול, אז מתאים לכל גיל.",
+      "box": "movie-night",
+      "alternative": null
+    },
+    {
+      "urlName": "game-day",
+      "title": "צפייה במשחק",
+      "reason": "בירה קרה, צ׳יפס, בייגלה ואגוזים, קולה ומים, טריוויה להפסקה, תחתיות ופותחן לכל הקבוצה מול המסך.",
+      "box": "game-day",
+      "alternative": null
+    },
+    {
+      "urlName": "bachelor-party",
+      "title": "מסיבת רווקים/ות",
+      "reason": "טקילה ובקבוק מבעבע, משחק קלפים למסיבה, כוסות צ׳ייסר, ליים ובלונים ללילה האחרון בחופש.",
+      "box": "bachelor-party",
+      "alternative": null
+    },
+    {
+      "urlName": "family-friday",
+      "title": "ערב שישי משפחתי",
+      "reason": "מיץ ענבים מבעבע, מיץ תפוזים ולימונדה, אגוזים ושוקולד, וטריוויה לכל הגילים. בלי אלכוהול.",
+      "box": "family-friday",
+      "alternative": null
+    }
+  ]
+}

@@ -1,0 +1,864 @@
+{
+  "boxes": [
+    {
+      "urlName": "friends-night",
+      "name": "Friends Night Box",
+      "title": "ערב חברים",
+      "description": "מפגש עם החבר׳ה: משחק שוברי קרח שפותח את הערב, שתייה לכל הקבוצה, נשנושים, קרח וכוסות.",
+      "imagePath": "/boxes/friends-night.svg",
+      "fixedParticipants": null,
+      "rules": [
+        {
+          "product": "icebreaker-cards",
+          "quantityType": "PER_GROUP",
+          "amount": 1,
+          "groupSize": 8
+        },
+        {
+          "product": "cola",
+          "quantityType": "PER_PERSON",
+          "amount": 750,
+          "isFlexible": true
+        },
+        {
+          "product": "mineral-water",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "lager-beer",
+          "quantityType": "PER_PERSON",
+          "amount": 495,
+          "maxPerPerson": 660,
+          "alternative": "alcohol-free-beer"
+        },
+        {
+          "product": "salted-chips",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "pretzels",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "ice-bag",
+          "quantityType": "PER_PERSON",
+          "amount": 500
+        },
+        {
+          "product": "disposable-cups",
+          "quantityType": "PER_PERSON",
+          "amount": 2
+        },
+        {
+          "product": "napkins",
+          "quantityType": "PER_PERSON",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "urlName": "pre-game",
+      "name": "Pre-Game Box",
+      "title": "פרה־גיים / מסיבת בית",
+      "description": "מחממים מנועים לפני היציאה: משחק מסיבה, בקבוק ומיקסרים, קשיות קוקטייל, קרח וכוסות.",
+      "imagePath": "/boxes/pre-game.svg",
+      "fixedParticipants": null,
+      "rules": [
+        {
+          "product": "party-card-game",
+          "quantityType": "FIXED",
+          "amount": 1,
+          "alternative": "icebreaker-cards"
+        },
+        {
+          "product": "vodka",
+          "quantityType": "PER_PERSON",
+          "amount": 116.66,
+          "maxPerPerson": 140,
+          "alternative": "mocktail-mix"
+        },
+        {
+          "product": "cola",
+          "quantityType": "PER_PERSON",
+          "amount": 750,
+          "isFlexible": true
+        },
+        {
+          "product": "tonic-water",
+          "quantityType": "PER_PERSON",
+          "amount": 250,
+          "isFlexible": true
+        },
+        {
+          "product": "mineral-water",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "salted-chips",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "bamba",
+          "quantityType": "PER_PERSON",
+          "amount": 1,
+          "isFlexible": true
+        },
+        {
+          "product": "cocktail-straws",
+          "quantityType": "PER_PERSON",
+          "amount": 2
+        },
+        {
+          "product": "shot-glasses",
+          "quantityType": "PER_PERSON",
+          "amount": 1
+        },
+        {
+          "product": "ice-bag",
+          "quantityType": "PER_PERSON",
+          "amount": 500
+        },
+        {
+          "product": "disposable-cups",
+          "quantityType": "PER_PERSON",
+          "amount": 2
+        },
+        {
+          "product": "napkins",
+          "quantityType": "PER_PERSON",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "urlName": "beer-pong",
+      "name": "Beer Pong Box",
+      "title": "ערב ביר פונג",
+      "description": "שולחן, כוסות וכדורים — והתחרות מתחילה. הערכה כוללת כוסות, אז לא הוספנו עוד.",
+      "imagePath": "/boxes/beer-pong.svg",
+      "fixedParticipants": null,
+      "rules": [
+        {
+          "product": "beer-pong-kit",
+          "quantityType": "FIXED",
+          "amount": 1
+        },
+        {
+          "product": "lager-beer",
+          "quantityType": "PER_PERSON",
+          "amount": 495,
+          "maxPerPerson": 660,
+          "alternative": "alcohol-free-beer"
+        },
+        {
+          "product": "cola",
+          "quantityType": "PER_PERSON",
+          "amount": 750,
+          "isFlexible": true
+        },
+        {
+          "product": "mineral-water",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "salted-chips",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "pretzels",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "ice-bag",
+          "quantityType": "PER_PERSON",
+          "amount": 500
+        },
+        {
+          "product": "napkins",
+          "quantityType": "PER_PERSON",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "urlName": "game-night",
+      "name": "Game Night Box",
+      "title": "ערב משחקים",
+      "description": "משחק קופסה, פופקורן ותחרות ידידותית: משחק טריוויה, נשנושים, שתייה קלה ומים, כוסות ומפיות.",
+      "imagePath": "/boxes/game-night.svg",
+      "fixedParticipants": null,
+      "rules": [
+        {
+          "product": "trivia-game",
+          "quantityType": "FIXED",
+          "amount": 1
+        },
+        {
+          "product": "cola",
+          "quantityType": "PER_PERSON",
+          "amount": 750,
+          "isFlexible": true
+        },
+        {
+          "product": "mineral-water",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "butter-popcorn",
+          "quantityType": "PER_PERSON",
+          "amount": 1,
+          "isFlexible": true
+        },
+        {
+          "product": "salted-chips",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "ice-bag",
+          "quantityType": "PER_PERSON",
+          "amount": 500
+        },
+        {
+          "product": "disposable-cups",
+          "quantityType": "PER_PERSON",
+          "amount": 2
+        },
+        {
+          "product": "napkins",
+          "quantityType": "PER_PERSON",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "urlName": "date-night",
+      "name": "Date Night Box",
+      "title": "ערב זוגי",
+      "description": "ערב לשניים: משחק שיחה לזוגות, בקבוק יין, שוקולד מריר וכוסות יין.",
+      "imagePath": "/boxes/date-night.svg",
+      "fixedParticipants": 2,
+      "rules": [
+        {
+          "product": "couples-conversation-game",
+          "quantityType": "FIXED",
+          "amount": 1
+        },
+        {
+          "product": "red-wine",
+          "quantityType": "PER_PERSON",
+          "amount": 250,
+          "maxPerPerson": 375,
+          "alternative": "mocktail-mix"
+        },
+        {
+          "product": "lemonade",
+          "quantityType": "PER_PERSON",
+          "amount": 750,
+          "isFlexible": true
+        },
+        {
+          "product": "mineral-water",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "dark-chocolate",
+          "quantityType": "PER_PERSON",
+          "amount": 1,
+          "isFlexible": true
+        },
+        {
+          "product": "mixed-nuts",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "wine-glasses",
+          "quantityType": "FIXED",
+          "amount": 2
+        },
+        {
+          "product": "corkscrew",
+          "quantityType": "FIXED",
+          "amount": 1
+        },
+        {
+          "product": "napkins",
+          "quantityType": "PER_PERSON",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "urlName": "couples-games",
+      "name": "Couples Games Box",
+      "title": "משחקי זוגות",
+      "description": "ערב משחקים לשניים: משחק שיחה ומשחק קלפים, יין רוזה, מתוקים וכוסות.",
+      "imagePath": "/boxes/couples-games.svg",
+      "fixedParticipants": 2,
+      "rules": [
+        {
+          "product": "couples-conversation-game",
+          "quantityType": "FIXED",
+          "amount": 1
+        },
+        {
+          "product": "party-card-game",
+          "quantityType": "FIXED",
+          "amount": 1,
+          "alternative": "trivia-game"
+        },
+        {
+          "product": "rose-wine",
+          "quantityType": "PER_PERSON",
+          "amount": 250,
+          "maxPerPerson": 375,
+          "alternative": "mocktail-mix"
+        },
+        {
+          "product": "cola",
+          "quantityType": "PER_PERSON",
+          "amount": 750,
+          "isFlexible": true
+        },
+        {
+          "product": "mineral-water",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "gummy-candy",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "salted-chips",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "wine-glasses",
+          "quantityType": "FIXED",
+          "amount": 2
+        },
+        {
+          "product": "napkins",
+          "quantityType": "PER_PERSON",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "urlName": "chill",
+      "name": "Chill Box",
+      "title": "ערב צ׳יל",
+      "description": "רגוע, נעים, בלי מאמץ: משחק קלפים קליל, לימונדה, נשנושים וכל האביזרים הבסיסיים.",
+      "imagePath": "/boxes/chill.svg",
+      "fixedParticipants": null,
+      "rules": [
+        {
+          "product": "icebreaker-cards",
+          "quantityType": "PER_GROUP",
+          "amount": 1,
+          "groupSize": 8
+        },
+        {
+          "product": "lemonade",
+          "quantityType": "PER_PERSON",
+          "amount": 750,
+          "isFlexible": true
+        },
+        {
+          "product": "mineral-water",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "pretzels",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "gummy-candy",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "ice-bag",
+          "quantityType": "PER_PERSON",
+          "amount": 500
+        },
+        {
+          "product": "disposable-cups",
+          "quantityType": "PER_PERSON",
+          "amount": 2
+        },
+        {
+          "product": "napkins",
+          "quantityType": "PER_PERSON",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "urlName": "cocktail-night",
+      "name": "Cocktail Night Box",
+      "title": "ערב קוקטיילים",
+      "description": "מערבבים בבית: ג׳ין ורום עם טוניק, סודה וסירופ, ליים, שייקר וג׳יגר, אגוזים, קרח וכוסות.",
+      "imagePath": "/boxes/cocktail-night.svg",
+      "fixedParticipants": null,
+      "rules": [
+        {
+          "product": "icebreaker-cards",
+          "quantityType": "FIXED",
+          "amount": 1
+        },
+        {
+          "product": "gin",
+          "quantityType": "PER_PERSON",
+          "amount": 70,
+          "maxPerPerson": 140,
+          "alternative": "mocktail-mix"
+        },
+        {
+          "product": "rum",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "maxPerPerson": 140,
+          "alternative": "orange-juice"
+        },
+        {
+          "product": "tonic-water",
+          "quantityType": "PER_PERSON",
+          "amount": 250,
+          "isFlexible": true
+        },
+        {
+          "product": "soda",
+          "quantityType": "PER_PERSON",
+          "amount": 250,
+          "isFlexible": true
+        },
+        {
+          "product": "lemonade",
+          "quantityType": "PER_PERSON",
+          "amount": 250,
+          "isFlexible": true
+        },
+        {
+          "product": "cocktail-syrup",
+          "quantityType": "PER_GROUP",
+          "amount": 1,
+          "groupSize": 6,
+          "isFlexible": true
+        },
+        {
+          "product": "mineral-water",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "mixed-nuts",
+          "quantityType": "PER_PERSON",
+          "amount": 40,
+          "isFlexible": true
+        },
+        {
+          "product": "limes",
+          "quantityType": "PER_PERSON",
+          "amount": 1
+        },
+        {
+          "product": "cocktail-shaker",
+          "quantityType": "FIXED",
+          "amount": 1
+        },
+        {
+          "product": "jigger",
+          "quantityType": "FIXED",
+          "amount": 1
+        },
+        {
+          "product": "ice-bag",
+          "quantityType": "PER_PERSON",
+          "amount": 500
+        },
+        {
+          "product": "disposable-cups",
+          "quantityType": "PER_PERSON",
+          "amount": 2
+        },
+        {
+          "product": "stirrers",
+          "quantityType": "PER_PERSON",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "urlName": "birthday",
+      "name": "Birthday Box",
+      "title": "יום הולדת",
+      "description": "חוגגים כמו שצריך: בלונים, בקבוק מבעבע להרמת כוסית, לימונדה, ממתקים ופופקורן, משחק טריוויה, כוסות ומפיות.",
+      "imagePath": "/boxes/birthday.svg",
+      "fixedParticipants": null,
+      "rules": [
+        {
+          "product": "trivia-game",
+          "quantityType": "FIXED",
+          "amount": 1
+        },
+        {
+          "product": "sparkling-wine",
+          "quantityType": "PER_PERSON",
+          "amount": 125,
+          "maxPerPerson": 250,
+          "alternative": "mocktail-mix"
+        },
+        {
+          "product": "lemonade",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "mineral-water",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "gummy-candy",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "dark-chocolate",
+          "quantityType": "PER_GROUP",
+          "amount": 1,
+          "groupSize": 4,
+          "isFlexible": true
+        },
+        {
+          "product": "butter-popcorn",
+          "quantityType": "PER_PERSON",
+          "amount": 1,
+          "isFlexible": true
+        },
+        {
+          "product": "balloons",
+          "quantityType": "PER_PERSON",
+          "amount": 2
+        },
+        {
+          "product": "disposable-cups",
+          "quantityType": "PER_PERSON",
+          "amount": 2
+        },
+        {
+          "product": "napkins",
+          "quantityType": "PER_PERSON",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "urlName": "movie-night",
+      "name": "Movie Night Box",
+      "title": "ערב סרט",
+      "description": "סרט, ספה ופופקורן, בלי אלכוהול ולכל גיל: קולה, צ׳יפס וסוכריות גומי, מים, טריוויה לאחרי הסרט, כוסות ומפיות.",
+      "imagePath": "/boxes/movie-night.svg",
+      "fixedParticipants": null,
+      "rules": [
+        {
+          "product": "trivia-game",
+          "quantityType": "FIXED",
+          "amount": 1
+        },
+        {
+          "product": "cola",
+          "quantityType": "PER_PERSON",
+          "amount": 750,
+          "isFlexible": true
+        },
+        {
+          "product": "mineral-water",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "butter-popcorn",
+          "quantityType": "PER_PERSON",
+          "amount": 1,
+          "isFlexible": true
+        },
+        {
+          "product": "salted-chips",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "gummy-candy",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "disposable-cups",
+          "quantityType": "PER_PERSON",
+          "amount": 2
+        },
+        {
+          "product": "napkins",
+          "quantityType": "PER_PERSON",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "urlName": "game-day",
+      "name": "Game Day Box",
+      "title": "צפייה במשחק",
+      "description": "משחק בטלוויזיה וכולם על הספה: בירה קרה, צ׳יפס, בייגלה ואגוזים, קולה ומים, טריוויה להפסקה, קרח, תחתיות ופותחן.",
+      "imagePath": "/boxes/game-day.svg",
+      "fixedParticipants": null,
+      "rules": [
+        {
+          "product": "trivia-game",
+          "quantityType": "FIXED",
+          "amount": 1
+        },
+        {
+          "product": "lager-beer",
+          "quantityType": "PER_PERSON",
+          "amount": 660,
+          "maxPerPerson": 1320,
+          "alternative": "alcohol-free-beer"
+        },
+        {
+          "product": "cola",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "mineral-water",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "salted-chips",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "pretzels",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "mixed-nuts",
+          "quantityType": "PER_PERSON",
+          "amount": 30,
+          "isFlexible": true
+        },
+        {
+          "product": "ice-bag",
+          "quantityType": "PER_PERSON",
+          "amount": 500
+        },
+        {
+          "product": "coasters",
+          "quantityType": "PER_PERSON",
+          "amount": 1
+        },
+        {
+          "product": "bottle-opener",
+          "quantityType": "FIXED",
+          "amount": 1
+        },
+        {
+          "product": "disposable-cups",
+          "quantityType": "PER_PERSON",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "urlName": "bachelor-party",
+      "name": "Bachelor Party Box",
+      "title": "מסיבת רווקים/ות",
+      "description": "הלילה האחרון בחופש: טקילה ובקבוק מבעבע, משחק קלפים למסיבה, כוסות צ׳ייסר, ליים, בלונים, נשנושים וקרח.",
+      "imagePath": "/boxes/bachelor-party.svg",
+      "fixedParticipants": null,
+      "rules": [
+        {
+          "product": "party-card-game",
+          "quantityType": "FIXED",
+          "amount": 1,
+          "alternative": "icebreaker-cards"
+        },
+        {
+          "product": "tequila",
+          "quantityType": "PER_PERSON",
+          "amount": 70,
+          "maxPerPerson": 140,
+          "alternative": "mocktail-mix"
+        },
+        {
+          "product": "sparkling-wine",
+          "quantityType": "PER_PERSON",
+          "amount": 125,
+          "maxPerPerson": 250,
+          "alternative": "lemonade"
+        },
+        {
+          "product": "cola",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "mineral-water",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "salted-chips",
+          "quantityType": "PER_PERSON",
+          "amount": 50,
+          "isFlexible": true
+        },
+        {
+          "product": "bamba",
+          "quantityType": "PER_PERSON",
+          "amount": 1,
+          "isFlexible": true
+        },
+        {
+          "product": "limes",
+          "quantityType": "PER_PERSON",
+          "amount": 1
+        },
+        {
+          "product": "shot-glasses",
+          "quantityType": "PER_PERSON",
+          "amount": 1
+        },
+        {
+          "product": "balloons",
+          "quantityType": "PER_PERSON",
+          "amount": 2
+        },
+        {
+          "product": "ice-bag",
+          "quantityType": "PER_PERSON",
+          "amount": 500
+        },
+        {
+          "product": "disposable-cups",
+          "quantityType": "PER_PERSON",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "urlName": "family-friday",
+      "name": "Family Friday Box",
+      "title": "ערב שישי משפחתי",
+      "description": "ערב שישי עם כל המשפחה, בלי אלכוהול: מיץ ענבים מבעבע, מיץ תפוזים ולימונדה, אגוזים ושוקולד, טריוויה לכל הגילים, כוסות ומפיות.",
+      "imagePath": "/boxes/family-friday.svg",
+      "fixedParticipants": null,
+      "rules": [
+        {
+          "product": "trivia-game",
+          "quantityType": "FIXED",
+          "amount": 1
+        },
+        {
+          "product": "sparkling-grape-juice",
+          "quantityType": "PER_GROUP",
+          "amount": 1,
+          "groupSize": 4
+        },
+        {
+          "product": "orange-juice",
+          "quantityType": "PER_PERSON",
+          "amount": 250,
+          "isFlexible": true
+        },
+        {
+          "product": "lemonade",
+          "quantityType": "PER_PERSON",
+          "amount": 250,
+          "isFlexible": true
+        },
+        {
+          "product": "mineral-water",
+          "quantityType": "PER_PERSON",
+          "amount": 500,
+          "isFlexible": true
+        },
+        {
+          "product": "mixed-nuts",
+          "quantityType": "PER_PERSON",
+          "amount": 30,
+          "isFlexible": true
+        },
+        {
+          "product": "dark-chocolate",
+          "quantityType": "PER_GROUP",
+          "amount": 1,
+          "groupSize": 4,
+          "isFlexible": true
+        },
+        {
+          "product": "reusable-cups",
+          "quantityType": "PER_PERSON",
+          "amount": 1
+        },
+        {
+          "product": "napkins",
+          "quantityType": "PER_PERSON",
+          "amount": 3
+        }
+      ]
+    }
+  ]
+}
